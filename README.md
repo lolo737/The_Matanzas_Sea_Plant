@@ -14,7 +14,7 @@ It produced about 22 kW. That is enough to prove the principle, and far too litt
 
 The technology was not a fraud and not a fantasy. It was a real engine working with a very small temperature difference, and that is exactly the problem.
 
-- **The physics is stingy.** With a surface-to-depth gap of roughly 20 °C (an illustrative figure, not a measurement from the plant), the theoretical best efficiency is only a few percent. Real machines get a fraction of that.
+- **The physics is stingy.** With a surface-to-depth gap of roughly 20 °C (modern plants quote about 25 °C and 5 °C), the theoretical best efficiency is only about 7%, by my own arithmetic. Real machines get a fraction of that.
 - **The sea has to be moved.** Huge volumes of water have to be pumped through a long pipe, and the pumping eats into the little power you make.
 - **The pipe is the hard part.** A cold-water pipe over a kilometre long, in surf, is a marine engineering problem. Claude lost pipes to the sea more than once, and the plant ran only a short time before the final failure.
 - **The money ran out.** Private backers stopped funding after the run. Claude is reported to have paid from his own account. The Cuban contract disappeared with the fall of the Machado government in 1933.
@@ -24,7 +24,7 @@ These are the project's own summary of the sources, and the page lists where the
 
 ## What is in the repo
 
-- `index.html` is a single self-contained page: location map, site plan, section along the pipe, process diagram, timeline, financing, a table of where sources disagree, three photographs of the basin today, and source links.
+- `index.html` is a single self-contained page: location map, site plan, section along the pipe, process diagram, timeline, financing, a table of where sources disagree, a section on what has changed since 1930, three photographs of the basin today, and source links.
 - The four drawings are original redraws from sourced dimensions. They are marked P1 DRAFT and indicative. They are not copies of any original plan and are not for construction.
 - The three modern photographs were supplied by the project owner. The photographers are unidentified, so credits are open.
 
