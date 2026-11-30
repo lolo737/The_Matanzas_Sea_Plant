@@ -24,7 +24,7 @@ These are the project's own summary of the sources, and the page lists where the
 
 ## What is in the repo
 
-- `index.html` is a single self-contained page: location map, site plan, section along the pipe, process diagram, timeline, financing, a table of where sources disagree, a section on what has changed since 1930, three photographs of the basin today, and source links.
+- `index.html` is a single self-contained page: location map, site plan, section along the pipe, process diagram, timeline, financing, a table of where sources disagree, a section on what has changed since 1930 (modern OTEC, Quaise Energy's superhot geothermal drilling, Bosch's SOFC exit), three photographs of the basin today, and source links.
 - The four drawings are original redraws from sourced dimensions. They are marked P1 DRAFT and indicative. They are not copies of any original plan and are not for construction.
 - The three modern photographs were supplied by the project owner. The photographers are unidentified, so credits are open.
 
